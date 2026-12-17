@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PinTipLogo } from '@/components/PinTipLogo';
+import { AuthButton } from '@/components/AuthButton';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -19,10 +20,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <PinTipLogo />
             </Link>
 
-            <div className="flex items-center gap-3">
-              <span className="hidden text-xs font-medium text-slate-500 sm:inline">
+            <div className="flex items-center gap-2 sm:gap-3">
+              <span className="hidden text-xs font-medium text-slate-500 md:inline">
                 익명 보장 · 온체인 투명 집계 · 수수료 0%
               </span>
+              <AuthButton />
               <Link
                 href="/create"
                 className="rounded-full bg-emerald-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-600"
